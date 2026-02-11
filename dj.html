@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CRP Panel GA Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <h1>⚡ Conventional CRP Panel – GA Quiz</h1>
+        <p class="subtitle">Test your understanding of panel general arrangement</p>
+
+        <div id="quiz-box">
+            <h2 id="question">Question text</h2>
+
+            <div class="options">
+                <button class="option" onclick="checkAnswer(0)"></button>
+                <button class="option" onclick="checkAnswer(1)"></button>
+                <button class="option" onclick="checkAnswer(2)"></button>
+                <button class="option" onclick="checkAnswer(3)"></button>
+            </div>
+
+            <div class="info">
+                <span id="progress">Question 1 of 5</span>
+                <span id="score">Score: 0</span>
+            </div>
+        </div>
+
+        <button id="nextBtn" onclick="nextQuestion()">Next Question</button>
+
+        <div id="result-box" class="hidden">
+            <h2>🎯 Quiz Completed</h2>
+            <p id="final-score"></p>
+            <button onclick="restartQuiz()">Restart Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
